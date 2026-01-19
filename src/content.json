@@ -1,0 +1,45 @@
+{
+  "business": {
+    "name": "Tacos El Patrón",
+    "location": "Reynosa, Tamaulipas",
+    "specialty": "Tacos de bistec y pastor al carbón",
+    "description": "Taquería familiar con más de 15 años",
+    "phone": "899-123-4567",
+    "email": "victorb@gatofeo.net",
+    "address": "Av. Hidalgo 456, Col. Centro"
+  },
+  "generated": {
+    "headline": "Auténtico sabor al carbón desde hace 15 años",
+    "subheadline": "Tacos de bistec y pastor preparados como en casa, con la tradición familiar",
+    "about_title": "Nuestra Historia",
+    "about_text": "Desde hace más de 15 años, Tacos El Patrón ha sido parte de la tradición culinaria de Reynosa. Lo que comenzó como un sueño familiar se ha convertido en el lugar de confianza donde las familias regiomontanas disfrutan del auténtico sabor de los tacos al carbón.\n\nNuestra especialidad son los tacos de bistec y pastor, preparados con el método tradicional al carbón que le da ese sabor único e inigualable. Cada taco lleva el cariño y la experiencia de una familia que entiende que la buena comida une a las personas.\n\nEn Tacos El Patrón no solo servimos tacos, compartimos momentos. Aquí encontrarás ese sabor casero que tanto extrañas, preparado con ingredientes frescos y la sazón que solo los años de experiencia pueden dar.",
+    "slogan": "El sabor que une familias",
+    "unique_value": "Somos la taquería familiar de Reynosa que mantiene viva la tradición del taco al carbón con más de 15 años de experiencia.",
+    "cta_text": "Ven por tu orden"
+  },
+  "seo": {
+    "meta_title": "Tacos El Patrón Reynosa | Tacos al Carbón Auténticos",
+    "meta_description": "Los mejores tacos al carbón en Reynosa, Tamaulipas. Bistec y pastor con 15 años de tradición familiar. ¡Prueba el auténtico sabor hoy!",
+    "keywords": [
+      "tacos reynosa",
+      "tacos al carbón reynosa",
+      "tacos bistec reynosa",
+      "tacos pastor reynosa",
+      "restaurante reynosa tamaulipas"
+    ],
+    "og_title": "Tacos El Patrón - Auténtico sabor al carbón desde hace 15 años",
+    "og_description": "Desde hace más de 15 años, el lugar de confianza en Reynosa para disfrutar los mejores tacos de bistec y pastor al carbón. Tradición familiar que une.",
+    "schema_type": "Restaurant"
+  },
+  "branding": {
+    "primary_color": "#000000",
+    "secondary_color": "#ffffff",
+    "style": "moderno"
+  },
+  "modules": {
+    "contacto": {},
+    "horarios": {},
+    "menu": {},
+    "ubicacion": {}
+  }
+}

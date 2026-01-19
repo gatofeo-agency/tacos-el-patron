@@ -1,0 +1,74 @@
+---
+const { headline, subheadline, ctaText, ctaLink, backgroundImage } = Astro.props;
+---
+
+<section id="inicio" class="hero">
+  <div class="container hero-content">
+    <h1 class="hero-headline">{headline}</h1>
+    <p class="hero-subheadline">{subheadline}</p>
+    <a href={ctaLink || '#contacto'} class="btn btn-primary btn-large">
+      {ctaText || 'Contáctanos'}
+    </a>
+  </div>
+</section>
+
+<style define:vars={{ backgroundImage: backgroundImage ? `url(${backgroundImage})` : 'none' }}>
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    background-image: var(--backgroundImage);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding-top: 80px;
+  }
+  
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+  }
+  
+  .hero-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    max-width: 800px;
+  }
+  
+  .hero-headline {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+  
+  .hero-subheadline {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+  }
+  
+  .btn-large {
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+  }
+  
+  @media (max-width: 768px) {
+    .hero-headline {
+      font-size: 2rem;
+    }
+    
+    .hero-subheadline {
+      font-size: 1rem;
+    }
+  }
+</style>

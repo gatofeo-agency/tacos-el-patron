@@ -1,0 +1,53 @@
+---
+const { title, content, image } = Astro.props;
+---
+
+<section id="nosotros" class="section">
+  <div class="container about-container">
+    <div class="about-content">
+      <h2 class="about-title">{title}</h2>
+      <div class="about-text" set:html={content.replace(/\n/g, '<br><br>')} />
+    </div>
+    {image && (
+      <div class="about-image">
+        <img src={image} alt={title} />
+      </div>
+    )}
+  </div>
+</section>
+
+<style>
+  .about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+  
+  .about-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary);
+  }
+  
+  .about-text {
+    color: var(--color-text-light);
+    line-height: 1.8;
+  }
+  
+  .about-image img {
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+  
+  @media (max-width: 768px) {
+    .about-container {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+    
+    .about-image {
+      order: -1;
+    }
+  }
+</style>

@@ -1,0 +1,69 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+
+// Estos valores se reemplazan durante la generación
+const business = {
+  name: "Tacos El Patrón",
+  phone: "899-123-4567",
+  email: "victorb@gatofeo.net",
+  whatsapp: "528991234567",
+  address: "Av. Hidalgo 456, Col. Centro"
+};
+
+const content = {
+  headline: "Auténtico sabor al carbón desde hace 15 años",
+  subheadline: "Tacos de bistec y pastor preparados como en casa, con la tradición familiar",
+  ctaText: "Ven por tu orden",
+  aboutTitle: "Nuestra Historia",
+  aboutText: `Desde hace más de 15 años, Tacos El Patrón ha sido parte de la tradición culinaria de Reynosa. Lo que comenzó como un sueño familiar se ha convertido en el lugar de confianza donde las familias regiomontanas disfrutan del auténtico sabor de los tacos al carbón.
+
+Nuestra especialidad son los tacos de bistec y pastor, preparados con el método tradicional al carbón que le da ese sabor único e inigualable. Cada taco lleva el cariño y la experiencia de una familia que entiende que la buena comida une a las personas.
+
+En Tacos El Patrón no solo servimos tacos, compartimos momentos. Aquí encontrarás ese sabor casero que tanto extrañas, preparado con ingredientes frescos y la sazón que solo los años de experiencia pueden dar.`
+};
+
+const seo = {
+  metaTitle: "Tacos El Patrón Reynosa | Tacos al Carbón Auténticos",
+  metaDescription: "Los mejores tacos al carbón en Reynosa, Tamaulipas. Bistec y pastor con 15 años de tradición familiar. ¡Prueba el auténtico sabor hoy!"
+};
+---
+
+<Layout title={seo.metaTitle} description={seo.metaDescription}>
+  <Header 
+    businessName={business.name}
+    phone={business.phone}
+    whatsapp={business.whatsapp}
+  />
+  
+  <main>
+    <Hero 
+      headline={content.headline}
+      subheadline={content.subheadline}
+      ctaText={content.ctaText}
+    />
+    
+    <About 
+      title={content.aboutTitle}
+      content={content.aboutText}
+    />
+    
+    <Contact 
+      phone={business.phone}
+      email={business.email}
+      whatsapp={business.whatsapp}
+      address={business.address}
+    />
+  </main>
+  
+  <Footer 
+    businessName={business.name}
+    phone={business.phone}
+    email={business.email}
+    address={business.address}
+  />
+</Layout>
