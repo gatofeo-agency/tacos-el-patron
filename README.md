@@ -46,4 +46,4 @@ Configura estas variables en Cloudflare Pages > Settings > Environment variables
 
 ---
 
-Generado el 2026-01-19 05:21
+Generado el 2026-01-19 21:21
